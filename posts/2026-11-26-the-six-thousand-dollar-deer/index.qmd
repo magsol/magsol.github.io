@@ -1,0 +1,84 @@
+---
+title: "The Six Thousand Dollar Deer"
+subtitle: ""
+date: "2026-11-26 12:03:00"
+categories: [personal]
+citation:
+    url: https://magsol.github.io/2026-11-26-the-six-thousand-dollar-deer
+image: "sunset_blue_ridge.jpg"
+image-alt: "Sunset in a parking lot overlooking a valley located deep within Blue Ridge."
+author: "Shannon Quinn"
+---
+![](sunset_blue_ridge.jpg){.preview-image fig-alt="Sunset in a parking lot overlooking a valley located deep within Blue Ridge."}
+
+::: {.callout-warning}
+## Language, cynicism
+
+This is a vent. If you're not cool with that, that's totally fine; carry on. If your first inclination is to provide suggestions, this post isn't for you.
+
+:::
+
+I know I'm several weeks overdue on Part 2 of my "[human thoughts on AI](../2026-10-08-human-thoughts-on-ai-the-first-part/index.qmd)" blog post. The reason for the delay is i) me thinking of more questions worth answering, courtesy of recent events, ii) me *answering* more questions from friends and family, courtesy of recent events, and iii) Life<sup>TM</sup>.
+
+Real talk: it's mostly the first one.
+
+Out of no real motivation aside from wanting to vent---but also, as always, inspired by the wonderful Sir Terry Pratchett, whose book _Soul Music_ I'm currently reading---I present my song "The Six Thousand Dollar Deer", sung to the tune of "Grandma Got Run Over By A Reindeer". Enjoy, and have a wonderful Thanksgiving.
+
+---
+
+Mipha^[The name of our Honda CR-V.] got T-boned by a dumb buck\
+meeting with a friend at Firefly;\
+you can say "stuff happens, do some yoga,"\
+but as for me, I hope it will\
+eat shit and die
+
+We'd just finished another reno,\
+one that was anything but smooth:\
+they said "we'll be done within a day",\
+but triple that was closer to the truth
+
+When they showed us the front door\
+and how it wouldn't stay closed\
+I'm pretty sure that my brain melted,\
+any rational thought completely hosed
+
+Mipha got T-boned by a dumb buck\
+meeting with a friend at Firefly;\
+you can say "just relax and be grateful"\
+but as for me, I hope it will\
+eat shit and die
+
+As our door was being fucked up\
+I was already in too deep:\
+my attempts at rewiring switches\
+had knocked out power and wifi in one sweep
+
+This all happened in a week\
+that was supposed to be for rest\
+but instead it was more exhausting\
+than hitting a quarterly deadline, at best
+
+Mipha got T-boned by a dumb buck\
+meeting with a friend at Firefly;\
+you can say to "be the better person,"\
+but as for me, I hope it will\
+eat shit and die
+
+Since then our body shop has told us\
+that our car insurance sucks ass:\
+they'll tell us one thing, then do another\
+and so I've had to put them on blast
+
+So our dumb timeline marches on\
+(for a rundown, watch Che and Jost)\
+sometimes I think I'm going crazy
+
+**but let's be real: when you can be reinstated as President and CEO of the largest company in the world by market share in one of the most brazenly corrupt backroom deals in the _history_ of the United States, even after multiple extramarital affairs, including one with a clandestine asset of a major geopolitical rival to whom you may have sold corporate secrets at best, compromised national security at worst...**
+
+but it's clear I'm actually more sane than most
+
+Mipha got T-boned by a dumb buck\
+meeting with a friend at Firefly;\
+you can say "the universe bends toward justice,"\
+but as for me, I hope it will\
+eat shit and die
