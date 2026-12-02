@@ -4,7 +4,7 @@ subtitle: "All [good?] things must come to an end"
 date: "2024-05-23 18:21:00"
 categories: [personal, writing, weblogpomo]
 citation:
-    url: https://magsol.github.io/2024-05-23-weblogpomo2024-day-23-nearing-the-finish
+    url: https://magsol.github.io/posts/2024-05-23-weblogpomo2024-day-23-nearing-the-finish
 author: "Shannon Quinn"
 ---
 

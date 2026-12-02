@@ -4,7 +4,7 @@ subtitle: "Didn't I just start this thing?"
 date: "2025-01-01 15:36:00"
 categories: [personal, december adventure, magic the gathering, reverse proxy]
 citation:
-    url: https://magsol.github.io/2025-01-01-december-adventure-thats-a-wrap
+    url: https://magsol.github.io/posts/2025-01-01-december-adventure-thats-a-wrap
 image: "zippy.jpg"
 image-alt: "Picture of our black cat Zippy sitting in a chair intended for our 4yo, looking like she's the most relaxed any cat has ever been."
 author: "Shannon Quinn"

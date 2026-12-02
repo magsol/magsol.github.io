@@ -4,7 +4,7 @@ subtitle: "I think that's called a bake sale"
 date: "2022-07-13 16:30:00"
 categories: [personal, raspberry pi, cluster, ir, wildlife, camera, homelab, kubernetes, k3s, nas]
 citation:
-    url: https://magsol.github.io/2022-07-13-the-raspberry-pi-cluster
+    url: https://magsol.github.io/posts/2022-07-13-the-raspberry-pi-cluster
 image: "birdhouse.jpg"
 image-alt: "A birdhouse sized for small owls, being retrofitted to house a single Raspberry Pi 3B+ connected to multiple cameras positioned discreetly on the outside of the birdhouse, while still providing room inside for birds to nest."
 author: "Shannon Quinn"

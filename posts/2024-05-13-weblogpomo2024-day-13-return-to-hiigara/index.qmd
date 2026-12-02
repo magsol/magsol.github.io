@@ -4,7 +4,7 @@ subtitle: "May the burden remain"
 date: "2024-05-13 21:59:00"
 categories: [personal, writing, weblogpomo, gaming]
 citation:
-    url: https://magsol.github.io/2024-05-13-weblogpomo2024-day-13-return-to-hiigara
+    url: https://magsol.github.io/posts/2024-05-13-weblogpomo2024-day-13-return-to-hiigara
 author: "Shannon Quinn"
 ---
 

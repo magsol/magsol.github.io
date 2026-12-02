@@ -3,7 +3,7 @@ title: "Quinnwitz in Ireland"
 date: "2019-06-03 19:24:00"
 categories: [personal, travel, ireland]
 citation:
-    url: https://magsol.github.io/2019-06-03-quinnwitz-in-ireland
+    url: https://magsol.github.io/posts/2019-06-03-quinnwitz-in-ireland
 image: "gapofdunloe.jpg"
 image-alt: "The Gap of Dunloe in Killarney, Ireland."
 author: "Shannon Quinn"

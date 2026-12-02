@@ -4,7 +4,7 @@ subtitle: "Took two months and a LOT of head-banging"
 date: "2026-04-08 13:38:00"
 categories: [personal, homelab, solar, inverter, converter, cabling, modbus]
 citation:
-    url: https://magsol.github.io/2026-04-08-fully-offline-solar-monitoring
+    url: https://magsol.github.io/posts/2026-04-08-fully-offline-solar-monitoring
 image: "inverter.jpeg"
 image-alt: "A picture of the front monitor panel of my Sol-Ark inverter, showing a graphical representation of the basic real-time values it monitors and maintains: incoming grid power, solar generation, battery charge levels, and outgoing grid electricity."
 author: "Shannon Quinn"

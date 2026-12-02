@@ -4,7 +4,7 @@ subtitle: "Pay no attention to the wasteland of unfinished endeavors"
 date: "2024-05-07 16:25:00"
 categories: [personal, writing, weblogpomo]
 citation:
-    url: https://magsol.github.io/2024-05-07-weblogpomo2024-day-7-the-importance-of-personal-projects
+    url: https://magsol.github.io/posts/2024-05-07-weblogpomo2024-day-7-the-importance-of-personal-projects
 author: "Shannon Quinn"
 ---
 

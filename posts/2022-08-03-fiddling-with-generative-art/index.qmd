@@ -3,7 +3,7 @@ title: "Fiddling with generative art models"
 date: "2022-08-03 11:54:00"
 categories: [personal, professional, ai, generative modeling, deep learning, raspberry pi, legal disclaimer, zelda, family]
 citation:
-    url: https://magsol.github.io/2022-08-03-fiddling-with-generative-art
+    url: https://magsol.github.io/posts/2022-08-03-fiddling-with-generative-art
 image: "starfield.png"
 image-alt: "Generated with the text: `4K, wide angle, hyper detailed, starfield, nighttime sky, crescent moons, stars, nebulae, cosmic` by MidjourneyAI."
 author: "Shannon Quinn"

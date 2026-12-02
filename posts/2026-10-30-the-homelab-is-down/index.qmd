@@ -4,7 +4,7 @@ subtitle: "Day two of ???"
 date: "2026-10-30 16:03:00"
 categories: [personal, homelab, home improvement, contractors]
 citation:
-    url: https://magsol.github.io/2026-10-30-the-homelab-is-down
+    url: https://magsol.github.io/posts/2026-10-30-the-homelab-is-down
 image: "junctionbox.jpg"
 image-alt: "iPhone camera photo of an open 3-gang junction box on a wall, with wires chaotically spilling out like tentacles from some kind of [Eldrazi horror](https://mtg.fandom.com/wiki/Eldrazi)."
 author: "Shannon Quinn"

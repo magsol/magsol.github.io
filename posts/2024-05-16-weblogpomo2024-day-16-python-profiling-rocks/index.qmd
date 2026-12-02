@@ -4,7 +4,7 @@ subtitle: "Lack of profiling is the root of all evil"
 date: "2024-05-16 21:59:00"
 categories: [professional, writing, weblogpomo, programming, python]
 citation:
-    url: https://magsol.github.io/2024-05-16-weblogpomo2024-day-16-python-profiling-rocks
+    url: https://magsol.github.io/posts/2024-05-16-weblogpomo2024-day-16-python-profiling-rocks
 author: "Shannon Quinn"
 ---
 

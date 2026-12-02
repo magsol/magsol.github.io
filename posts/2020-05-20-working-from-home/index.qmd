@@ -3,7 +3,7 @@ title: "At home during COVID-19"
 date: "2020-05-20 12:00:00"
 categories: [personal, professional, covid-19, sars-cov-2, work from home, zelda, pandemic, furbabies, zippy the cat, clover the bun]
 citation:
-    url: https://magsol.github.io/2020-05-20-working-from-home
+    url: https://magsol.github.io/posts/2020-05-20-working-from-home
 image: "instachaaz.png"
 image-alt: "A stick figure standing in front of a Wheel of Fortune style wheel, where each possible option is something regrettable, and the person's thought bubble says 'Ooh! Wonder what it's going to be today?'"
 author: "Shannon Quinn"

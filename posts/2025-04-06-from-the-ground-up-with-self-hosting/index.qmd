@@ -4,7 +4,7 @@ subtitle: "Fifty steps back, one step forward"
 date: "2025-04-06 14:54:00"
 categories: [personal, self hosting, kubernetes, k3s, mastodon, unraid]
 citation:
-    url: https://magsol.github.io/2025-04-06-from-the-ground-up-with-self-hosting
+    url: https://magsol.github.io/posts/2025-04-06-from-the-ground-up-with-self-hosting
 image: "light_tunnel.jpg"
 image-alt: "A Playground-generated image of a walking path flanked by old-timey lights leading into what appears to be a castle (aka, the destination)."
 author: "Shannon Quinn"

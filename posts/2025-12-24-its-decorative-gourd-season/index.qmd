@@ -4,7 +4,7 @@ subtitle: "A bipolar Festivus treatise"
 date: "2025-12-24 09:44:00"
 categories: [personal, festivus, holidays]
 citation:
-    url: https://magsol.github.io/2025-12-24-its-decorative-gourd-season
+    url: https://magsol.github.io/posts/2025-12-24-its-decorative-gourd-season
 image: "decorative_gourd.jpeg"
 image-alt: "A classic coffee mug from McSweeney's, which has the text: 'It's decorate gourd season, motherfuckers.'"
 author: "Shannon Quinn"

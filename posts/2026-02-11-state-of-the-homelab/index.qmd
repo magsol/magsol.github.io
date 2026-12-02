@@ -4,7 +4,7 @@ subtitle: "Less a new recurring post and more a gimmick to return to blogging"
 date: "2026-02-11 21:52:00"
 categories: [personal, self hosting, homelab, k3s, kubernetes, unraid, nas]
 citation:
-    url: https://magsol.github.io/2026-02-11-state-of-the-homelab
+    url: https://magsol.github.io/posts/2026-02-11-state-of-the-homelab
 image: "zelink.jpg"
 image-alt: "A screenshot from _Hyrule Warriors: Age of Imprisonment_ showing Zelda and the Knight Construct walking into battle under a blood moon."
 author: "Shannon Quinn"

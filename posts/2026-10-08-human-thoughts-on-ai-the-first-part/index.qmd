@@ -4,7 +4,7 @@ subtitle: "Seems like everyone has an opinion, anyway here's mine"
 date: "2026-10-08 19:04:00"
 categories: [professional, personal, ai]
 citation:
-    url: https://magsol.github.io/2026-10-08-human-thoughts-on-ai-the-first-part
+    url: https://magsol.github.io/posts/2026-10-08-human-thoughts-on-ai-the-first-part
 image: "moonrise.jpeg"
 image-alt: "A recent moonrise throwing out J.J. Abrams-magnitude lens flares."
 author: "Shannon Quinn"

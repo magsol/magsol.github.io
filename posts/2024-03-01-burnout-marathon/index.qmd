@@ -4,7 +4,7 @@ subtitle: "The least fun race you'll ever run"
 date: "2024-03-01 16:12:00"
 categories: [personal, burnout]
 citation:
-    url: https://magsol.github.io/2024-03-01-burnout-marathon
+    url: https://magsol.github.io/posts/2024-03-01-burnout-marathon
 image: "clouds.jpg"
 image-alt: "Landscape photo of stringy cirrus clouds near sunset."
 author: "Shannon Quinn"

@@ -4,7 +4,7 @@ subtitle: "Day 2...ish"
 date: "2024-12-05 16:15:00"
 categories: [personal, december adventure, magic the gathering]
 citation:
-    url: https://magsol.github.io/2024-12-05-december-adventure-ajani-goldmane
+    url: https://magsol.github.io/posts/2024-12-05-december-adventure-ajani-goldmane
 image: "ajani.jpg"
 image-alt: "Artist rendition of the MtG planeswalker Ajani Goldmane. https://magic-the-gathring-lore.fandom.com/wiki/Ajani_Goldmane"
 author: "Shannon Quinn"

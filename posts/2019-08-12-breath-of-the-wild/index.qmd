@@ -3,7 +3,7 @@ title: "Breath of Fresh (albeit, indoor) Air"
 date: "2019-08-12 13:53:00"
 categories: [personal, breath of the wild, zelda, running, gaming, nerds, the lady, injury]
 citation:
-    url: https://magsol.github.io/2019-08-12-breath-of-the-wild
+    url: https://magsol.github.io/posts/2019-08-12-breath-of-the-wild
 image: "lakehylia.jpg"
 image-alt: "Link from Breath of the Wild overlooking the scenery from the vantage point of Lake Hylia."
 author: "Shannon Quinn"

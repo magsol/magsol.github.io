@@ -4,7 +4,7 @@ subtitle: "Daily blogging is a high bar to clear"
 date: "2024-05-01 20:24:00"
 categories: [personal, writing, weblogpomo]
 citation:
-    url: https://magsol.github.io/2024-05-01-weblogpomo2024-begin
+    url: https://magsol.github.io/posts/2024-05-01-weblogpomo2024-begin
 image: "welcome_shannon.jpg"
 image-alt: "A flatscreen TV showing the words 'Welcome, Shannon' with a flowery background."
 author: "Shannon Quinn"

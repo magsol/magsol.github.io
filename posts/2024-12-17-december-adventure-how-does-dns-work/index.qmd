@@ -4,7 +4,7 @@ subtitle: "How could something so simple be so complicated"
 date: "2024-12-17 21:06:00"
 categories: [personal, december adventure, reverse proxy, traefik, dns]
 citation:
-    url: https://magsol.github.io/2024-12-17-december-adventure-how-does-dns-work
+    url: https://magsol.github.io/posts/2024-12-17-december-adventure-how-does-dns-work
 image: "itwasdns.png"
 image-alt: "Meme showing a haiku: 'It's not DNS / There's no way it's DNS / It was DNS.' Credit: https://www.reddit.com/r/sysadmin/comments/6qhih0/its_always_dns/"
 author: "Shannon Quinn"

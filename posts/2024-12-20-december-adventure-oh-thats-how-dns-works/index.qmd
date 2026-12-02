@@ -4,7 +4,7 @@ subtitle: "Day 20. How did I get here?"
 date: "2024-12-20 16:26:00"
 categories: [personal, december adventure, traefik, dns]
 citation:
-    url: https://magsol.github.io/2024-12-20-december-adventure-oh-thats-how-dns-works
+    url: https://magsol.github.io/posts/2024-12-20-december-adventure-oh-thats-how-dns-works
 image: "snowbun.png"
 image-alt: "Picture of our white bunny Clover enjoying a rare snowfall, from back in 2018. She was our little snowshoe hare."
 author: "Shannon Quinn"

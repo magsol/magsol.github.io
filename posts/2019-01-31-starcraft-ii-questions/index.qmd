@@ -3,7 +3,7 @@ title: "StarCraft II Questions"
 date: "2019-01-31 15:26:00"
 categories: [personal, gaming, video games]
 citation:
-    url: https://magsol.github.io/2019-01-31-starcraft-ii-questions
+    url: https://magsol.github.io/posts/2019-01-31-starcraft-ii-questions
 image: "do_you_wanna_play_sc2.jpeg"
 image-alt: "A meme image of the Frozen song, with the words instead indicating 'Do you want to play Starcraft?'"
 author: "Shannon Quinn"

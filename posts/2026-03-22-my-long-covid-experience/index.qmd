@@ -4,7 +4,7 @@ subtitle: "Sorry, 'post-viral symptoms'"
 date: "2026-03-22 12:06:00"
 categories: [personal, news, birthday, covid, long covid]
 citation:
-    url: https://magsol.github.io/2026-03-22-my-long-covid-experience
+    url: https://magsol.github.io/posts/2026-03-22-my-long-covid-experience
 image: "children_of_strife.jpg"
 image-alt: "Adrian Tchaikovsky's newest book in the _Children of Time_ series, _Children of Strife_. Shows a hardcover book in the same style as the other books in the series, though the planet is a sickly green."
 author: "Shannon Quinn"

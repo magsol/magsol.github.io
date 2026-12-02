@@ -4,7 +4,7 @@ subtitle: "The mostly long and some short of building your own desktop"
 date: "2024-01-25 19:09:00"
 categories: [personal, professional, news, makar]
 citation:
-    url: https://magsol.github.io/2024-01-25-the-legend-of-makar
+    url: https://magsol.github.io/posts/2024-01-25-the-legend-of-makar
 image: "makar.jpg"
 image-alt: "A picture of the Ubuntu landing screen for logged in users, on an ultrawide screen monitor set on a small desk."
 lightbox: true

@@ -3,7 +3,7 @@ title: "Back in Action"
 date: "2021-12-30 16:25:00"
 categories: [personal, blogging, python, pelican, dependency hell]
 citation:
-    url: https://magsol.github.io/2021-12-30-back-in-action
+    url: https://magsol.github.io/posts/2021-12-30-back-in-action
 image: "https://c.tenor.com/ZFc20z8DItkAAAAd/facepalm-really.gif"
 image-alt: "Facepalm gif meme from The Office."
 author: "Shannon Quinn"

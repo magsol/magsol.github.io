@@ -4,7 +4,7 @@ subtitle: "Both small, and infinite"
 date: "2026-06-27 18:59:00"
 categories: [professional, personal]
 citation:
-    url: https://magsol.github.io/2026-06-27-from-0-to-1
+    url: https://magsol.github.io/posts/2026-06-27-from-0-to-1
 image: "recovery.jpeg"
 image-alt: "My Garmin Forerunner running watch displaying its 'Training Readiness' metric, with a giant red '1' (out of 100) score, and a 'Poor: Let your body recover' tagline underneath."
 author: "Shannon Quinn"

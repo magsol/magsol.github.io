@@ -3,7 +3,7 @@ title: "An einsum use-case"
 date: "2018-06-19 16:58:02"
 categories: [professional, python]
 citation:
-  url: 'https://magsol.github.io/2018-06-19-an-einsum-use-case'
+  url: 'https://magsol.github.io/posts/2018-06-19-an-einsum-use-case'
 format:
   html:
     code-fold: true

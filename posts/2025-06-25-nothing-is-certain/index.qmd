@@ -4,7 +4,7 @@ subtitle: "On an unrelated note, I really enjoyed the newest Mission Impossible"
 date: "2025-06-25 22:17:00"
 categories: [personal, professional]
 citation:
-    url: https://magsol.github.io/2025-06-25-nothing-is-certain
+    url: https://magsol.github.io/posts/2025-06-25-nothing-is-certain
 image: "portal.png"
 image-alt: "A Playground-generated image of a portal that very closely resembles an artificial wormhole from Stargate but is sufficiently different."
 author: "Shannon Quinn"

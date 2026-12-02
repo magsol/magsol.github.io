@@ -3,7 +3,7 @@ title: "What the f*@$ is this s%#& (2022 ed.)"
 date: "2022-01-05 21:15:00"
 categories: [personal, professional, clover the bun, z, covid-19, running, professor, university, quansight, travel, holidays, year in review]
 citation:
-    url: https://magsol.github.io/2022-01-05-what-the-f-is-this-s
+    url: https://magsol.github.io/posts/2022-01-05-what-the-f-is-this-s
 image: "clover.png"
 image-alt: "Our white bunny, Clover, sitting on the couch, looking beautiful."
 author: "Shannon Quinn"

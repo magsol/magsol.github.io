@@ -4,7 +4,7 @@ subtitle: "Day 1, 4th attempt, of ???"
 date: "2024-12-04 10:42:00"
 categories: [personal, december adventure, magic the gathering, homelab]
 citation:
-    url: https://magsol.github.io/2024-12-04-december-adventure-2024-edition
+    url: https://magsol.github.io/posts/2024-12-04-december-adventure-2024-edition
 image: "decadv.png"
 image-alt: "AI-generated image of a snow-covered pine forest with a pathway of footprints leading into the distance, suggesting an adventure ahead."
 author: "Shannon Quinn"

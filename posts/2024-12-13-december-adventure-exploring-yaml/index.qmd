@@ -4,7 +4,7 @@ subtitle: "It's full of whitespace"
 date: "2024-12-13 16:19:00"
 categories: [personal, december adventure, yaml, reverse proxy, traefik, vs code]
 citation:
-    url: https://magsol.github.io/2024-12-13-december-adventure-exploring-yaml
+    url: https://magsol.github.io/posts/2024-12-13-december-adventure-exploring-yaml
 image: "mark_yaml.jpg"
 image-alt: "Two-paned meme image of Mark Hamill, with the first pane normal and the second pane showing indented blocks of Mark Hamill with the undertitle 'Mark Yaml'. Credit: https://www.reddit.com/r/ProgrammerHumor/comments/hwxsgi/ah_yes_mark_yaml/"
 author: "Shannon Quinn"

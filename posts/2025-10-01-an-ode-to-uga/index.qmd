@@ -4,7 +4,7 @@ subtitle: "And to leaving the academy"
 date: "2025-10-01 10:55:13"
 categories: [professional, academia, research, teaching, mentoring]
 citation:
-    url: https://magsol.github.io/2025-10-01-an-ode-to-uga
+    url: https://magsol.github.io/posts/2025-10-01-an-ode-to-uga
 image: "pix/nameplate.jpg"
 image-alt: "My UGA nameplate, which hung outside my Boyd office. It says School of Computing, University of Georgia. Shannon Quinn, PhD. Associate Professor."
 author: "Shannon Quinn"

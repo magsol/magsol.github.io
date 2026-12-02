@@ -4,7 +4,7 @@ subtitle: "What an existence, huh?"
 date: "2026-10-02 16:10:00"
 categories: [personal]
 citation:
-    url: https://magsol.github.io/2026-10-02-captain-its-october
+    url: https://magsol.github.io/posts/2026-10-02-captain-its-october
 image: "resilience.jpg"
 image-alt: "Oil-on-canvas painting of a riverbed with lots of greenery both in and out of the water, hanging on the wall at the local Botanical Gardens."
 author: "Shannon Quinn"

@@ -4,7 +4,7 @@ subtitle: "Messing with what works never works"
 date: "2024-12-09 17:33:00"
 categories: [personal, december adventure, yaml, helm chart, reverse proxy, traefik]
 citation:
-    url: https://magsol.github.io/2024-12-09-december-adventure-i-have-a-bad-feeling
+    url: https://magsol.github.io/posts/2024-12-09-december-adventure-i-have-a-bad-feeling
 image: "bad_feeling.jpg"
 image-alt: "Meme image of Obi-Wan Kenobi in a fighter from the Star Wars prequel trilogy, stating that he has a bad feeling about this."
 author: "Shannon Quinn"

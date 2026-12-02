@@ -4,7 +4,7 @@ subtitle: "Apparently it's not enough to merely save the world"
 date: "2023-07-30 14:25:00"
 categories: [personal, video games, zelda, tears of the kingdom]
 citation:
-    url: https://magsol.github.io/2023-07-30-hero-of-everything
+    url: https://magsol.github.io/posts/2023-07-30-hero-of-everything
 image: "link_cece_hat.jpg"
 image-alt: "An in-game picture of Link from _Tears of the Kingdom_ with pink hair and dark lipstick, and wearing the Cece hat. Picture from this Polygon article: https://www.polygon.com/legend-zelda-tears-kingdom/23725926/tears-of-the-kingdom-totk-best-hat-outfit-cece-mushroom-hat-how-to-get-slay ."
 author: "Shannon Quinn"

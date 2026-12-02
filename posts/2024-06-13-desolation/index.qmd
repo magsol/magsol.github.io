@@ -3,7 +3,7 @@ title: "Desolation"
 date: "2024-06-13 22:03:00"
 categories: [personal, professional]
 citation:
-    url: https://magsol.github.io/2024-06-13-desolation
+    url: https://magsol.github.io/posts/2024-06-13-desolation
 image: "clover_treat.jpg"
 image-alt: "An adorable senior white bunny with dark shading on her ears enjoying a treat while sitting in human Mama's lap."
 author: "Shannon Quinn"

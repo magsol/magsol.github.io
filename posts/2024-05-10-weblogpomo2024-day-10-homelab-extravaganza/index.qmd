@@ -4,7 +4,7 @@ subtitle: "Run ALL the apps!"
 date: "2024-05-10 16:32:00"
 categories: [personal, writing, weblogpomo, homelab]
 citation:
-    url: https://magsol.github.io/2024-05-10-weblogpomo2024-day-10-homelab-extravaganza
+    url: https://magsol.github.io/posts/2024-05-10-weblogpomo2024-day-10-homelab-extravaganza
 author: "Shannon Quinn"
 ---
 

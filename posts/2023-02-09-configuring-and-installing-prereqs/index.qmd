@@ -4,7 +4,7 @@ subtitle: "Welcome to dependency hell, we have recursion"
 date: "2023-02-09 14:39:00"
 categories: [personal, raspberry pi, k3s, mastodon, dependencies]
 citation:
-    url: https://magsol.github.io/2023-02-09-configuring-and-installing-prereqs
+    url: https://magsol.github.io/posts/2023-02-09-configuring-and-installing-prereqs
 image: "https://imgs.xkcd.com/comics/tech_loops.png"
 image-alt: "XKCD comic #1579, Tech Loops"
 author: "Shannon Quinn"

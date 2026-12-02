@@ -4,7 +4,7 @@ subtitle: "Kids say the darndest Sanderson-esque things."
 date: "2025-09-12 13:57:00"
 categories: [personal, professional]
 citation:
-    url: https://magsol.github.io/2025-09-12-well-do-our-best
+    url: https://magsol.github.io/posts/2025-09-12-well-do-our-best
 image: "pix/firefly_sunrise.jpg"
 image-alt: "The sun rising from the Athens Firefly trail."
 author: "Shannon Quinn"

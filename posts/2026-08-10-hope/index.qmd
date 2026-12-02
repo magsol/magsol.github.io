@@ -4,7 +4,7 @@ subtitle: "'Alas that these evil days should be mine'"
 date: "2026-08-10 14:17:00"
 categories: [personal]
 citation:
-    url: https://magsol.github.io/2026-08-10-hope
+    url: https://magsol.github.io/posts/2026-08-10-hope
 image: "ride_or_die.jpg"
 image-alt: "A screenshot from the pre-battle cutscene in _Age of Imprisonment_. From left to right: Queen Qia of the Zora, Princess Zelda, Gerudo Chieftan Ardi, and the Knight Construct, all walking under a blood moon. These four are the ones I choose for the most difficult battles, as their complementary abilities are truly an inspiration to behold. They are my AoI ride-or-die."
 author: "Shannon Quinn"

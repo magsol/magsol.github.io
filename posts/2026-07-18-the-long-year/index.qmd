@@ -4,7 +4,7 @@ subtitle: "Apologies to Sir Terry Pratchett and Stephen Baxter"
 date: "2026-07-18 14:42:00"
 categories: [professional]
 citation:
-    url: https://magsol.github.io/2026-07-18-the-long-year
+    url: https://magsol.github.io/posts/2026-07-18-the-long-year
 image: "images/parktrail.jpeg"
 image-alt: "Foggy morning on a trail run around a park on Bainbridge Island. You can see the sun poking through the trees and the fog laying across a field with a water tower on the opposite side from the rising sun."
 author: "Shannon Quinn"

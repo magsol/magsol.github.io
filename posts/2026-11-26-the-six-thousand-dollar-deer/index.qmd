@@ -4,7 +4,7 @@ subtitle: ""
 date: "2026-11-26 12:03:00"
 categories: [personal]
 citation:
-    url: https://magsol.github.io/2026-11-26-the-six-thousand-dollar-deer
+    url: https://magsol.github.io/posts/2026-11-26-the-six-thousand-dollar-deer
 image: "sunset_blue_ridge.jpg"
 image-alt: "Sunset in a parking lot overlooking a valley located deep within Blue Ridge."
 author: "Shannon Quinn"

@@ -4,7 +4,7 @@ subtitle: "Unmixed Gaussians but very mixed emotions"
 date: "2024-01-05 19:45:00"
 categories: [personal, professional, news, new year]
 citation:
-    url: https://magsol.github.io/2024-01-05-a-year-of-extremes
+    url: https://magsol.github.io/posts/2024-01-05-a-year-of-extremes
 image: "landscape.jpg"
 image-alt: "A picture of a forested landscape at sunset, the sun coming through the bare tree branches."
 author: "Shannon Quinn"

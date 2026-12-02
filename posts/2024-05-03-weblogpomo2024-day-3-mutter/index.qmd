@@ -4,7 +4,7 @@ subtitle: "Who knew a hitching command line could be so irritating?"
 date: "2024-05-03 20:24:00"
 categories: [personal, writing, weblogpomo, open source]
 citation:
-    url: https://magsol.github.io/2024-05-03-weblogpomo2024-day-3-mutter
+    url: https://magsol.github.io/posts/2024-05-03-weblogpomo2024-day-3-mutter
 author: "Shannon Quinn"
 ---
 
