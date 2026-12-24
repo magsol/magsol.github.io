@@ -1,0 +1,98 @@
+---
+title: "Gratitude: A Festivus Un-Tradition"
+subtitle: "Can't have gratitude without attitude"
+date: "2026-12-24 11:50:00"
+categories: [personal, gratitude, festivus]
+citation:
+    url: https://magsol.github.io/posts/2026-12-24-gratitude-a-festivus-un-tradition
+image: "therapist.jpg"
+image-alt: "A local bottle shop sign, with the subtext: 'I may not be famous, but your therapist knows my name.'"
+author: "Shannon Quinn"
+---
+![](therapist.jpg){.preview-image fig-alt="A local bottle shop sign, with the subtext: 'I may not be famous, but your therapist knows my name.'"}
+
+Among the usual adult activities during the weeks leading up to Christmas, including the superset of adult _parent_ activities, I've been trying to write the second part of my [AI blog post series](../2026-10-08-human-thoughts-on-ai-the-first-part/index.qmd). It took... a bit of a turn, and while I'm still working to steer it back, it got me thinking:
+
+I should write a Festivus post. Only this time, instead of the traditional [Airing of Grievances](https://en.wikipedia.org/wiki/Festivus), I should make it a gratitude post.
+
+Because as shitty as 2026 has been, there have been a lot of things I'm grateful for. Plus, the Part 2 post draft has taken a pretty dark turn, and I could stand to have a [bit of balance](https://knowyourmeme.com/memes/perfectly-balanced).
+
+::: {.callout-important}
+
+## CW: Language
+
+There's still going to be some rough language, so y'know, be warned and shit.
+
+:::
+
+Believe me, I am most definitely _not_ grateful for the [six thousand dollar deer](../2026-11-26-the-six-thousand-dollar-deer/index.qmd).
+
+![Not a fan of deer at the moment.](crash.jpg)
+
+But I am grateful nobody was hurt. I am grateful we had the means not only to live without our main car for six fucking weeks^[I am also _not_ grateful for AllState.], but also for [Specialty Paint and Body](https://specialtypaintandbody.com) who repaired our car even beyond what it was before. They also fought our insurance company _hard_, ultimately getting them to pay for all the work^[As in, pay for everything that they're fucking contractually obligated to pay. Fuckers.]. For that, I am so incredibly, deeply grateful.
+
+I am definitely not a fan of the fickleness of one's health. But I am grateful that, for the most part, I still have it. There are definitely some loose threads I'm pursuing^[More details in my end-of-year retrospective, sometime in January.], but I'm also grateful to have the means to follow up on health issues as they arise. In this post-capitalist hellscape, that's certainly not a given.
+
+I am grateful for my coaches, Gerard and Orlando, who have helped me to remember---viscerally, sometimes---that my limits are always higher than I think.
+
+![Limits, personified. Oopsie daisy. I am grateful I could meaningfully fix this.](cracked.jpg)
+
+I am also incredibly grateful that my family is healthy, too. We've spent all of 2026 deep in the valley of the [sandwich generation](https://en.wikipedia.org/wiki/Sandwich_generation)^[Go read [Cathryn's post about 2026](https://write2run.com/2026/12/23/2026-from-goals-to-grace/), viewed as one long documentary of the sandwich generation. It's great, and brutal.], and while I wouldn't wish it on anyone, I am grateful for friends who are also navigating this rough and unpredictable terrain, as we can try to navigate it together.
+
+I am so, so grateful for my job with Valo; giddily and profoundnly grateful. I have dear friends who are currently job hunting, and the market is a clusterfuck right now. I also keep comparing my work now to what I was doing in academia, and while I do miss the open-ended research, I don't really miss anything else.
+
+![So grateful for this job. Note: I do not actually work on an aircraft carrier.](nyc.jpg)
+
+I am not particularly grateful for AI. I'll go into a lot of detail in Part 2 of my series (whenever the fuck I can finish it), but 1) I do think the underlying technology is super cool and exciting, and 2) I do think there's a universe where the AI rollout was done differently and it was a positively transformative technology that actually helped the public. I suppose, if nothing else, I'm grateful that this is something we could _choose_ for ourselves, at any time.
+
+![I've now watched Cathryn play this all the way through. It's amazing.](oot.jpg)
+
+I AM SO GRATEFUL FOR ZELDA.
+
+I'm grateful for the universe, for the characters, for the stories, for the Ocarina remake, and for the [amazing trailer that just dropped](https://www.youtube.com/watch?v=nij2SeF120M) for the upcoming live action movie. We are absolutely going to see it!
+
+(I picked out references to at least three Zelda game titles, and also clocked at least one clip in the trailer that shared a very precise location with _The Lord of the Rings_^["They're taking the koroks to Isengard!"]. SO FREAKING EXCITED.)
+
+![Even if the movie is just [Link walking back and forth endlessly](https://youtu.be/SkK7ve8Isq8?t=552) through the Water Temple, I'll still watch it.](water_temple.jpg)
+
+I'm not a fan of home appliances breaking. But I am grateful for local contractors who are able to come out and fix a critical appliance on the same day it breaks. And, again, I'm grateful for the means to handle emergencies like that when they happen. That is certainly NOT a given, and is something that can change quickly.
+
+![New water heater. May it last as long as the one it replaced.](water_heater.jpg)
+
+I am grateful for independent artists who make wonderful things like custom _Magic: The Gathering_ cards. As AI has proliferated and been pushed into seemingly every major platform, I've been intentionally seeking out independent artists, both for fun and for business, and have been blown away by their work. [Andy Carolan](https://www.andycarolan.com), for instance, created my [new Mastodon profile image](https://quinnwitz.house/@magsol); I loved his work so much that I also commissioned some work from him for what I was working on at Valo.
+
+![A fantastic, A+ take on a classic card.](piggy.jpg)
+
+I am grateful for a partner who puts up with my endless tinkering, even when it results in a 24-hour home internet outage and I'm so anxiety-ridden I forget that surge protectors exist.
+
+![I am not particularly grateful for lowest-bidder home electrical wiring. But I am grateful for the knowledge and experience I have since picked up as a result of dealing with this schlock.](wiring.jpg)
+
+I am incredibly grateful for my hobbies, giving my near-constant desire to create and build things a useful and productive outlet that doesn't bother anyone else^[With the occasional catastrophic exception, like the aforementioned "24-hour house-wide internet outage." But otherwise I'd say the household has a 99.999% uptime.] and will, on occasion, actually improve things.
+
+I'm also grateful that, in an era of ever-increasing consumer hardware prices, I've got hardware that's going on 12 years old and still absolutely kicking ass. It's doing things it was never designed for, and with aplomb.
+
+![My venerable 1080 Ti, purchased in 2017, is pushing 10 years old; it's still an absolute beast and a master class in exemplifying personal computing hardware that was built _for users_, rather than for data centers.](hardware.jpg)
+
+Parenting is an evergreen reminder that change is constant: everything in life is seasonal; the hard stuff will get easier, and the easy stuff will get harder. We've been in a really fucking hard season of life, but I'm grateful knowing that it will be temporary.
+
+It doesn't make past pain or trauma go away, but it does make it slightly easier to live with.
+
+![I'm grateful that change is a constant.](another_life.jpg)
+
+Stress has felt omnipresent this year, to an extent reminiscent of the worst years of tenure-track. The _stressors_, however, have been completely different: sure, there's been work stress, but it's been nothing compared to the sandwich generation bullshit^[Go read Cathryn's post. Seriously.]. In that context, I am immensely grateful both for therapists and doctors who take the time to actually learn and give a shit about me as a person and patient, and for medications that, when used in the right circumstances, can make the unbearable bearable.
+
+It's not a magic insta-fix, but it really does feel like having a broken leg in a marathon, and then getting a wheelchair: it's still going to be a lot of fucking work to get to the finish, but at least now you've got a fighting chance of finishing AND doing it without injuring yourself further.
+
+I'm also grateful for little "hacks" like: deciding _not_ to wear my smart watch, after it spent literally three weeks telling me I was seemingly on the verge of death. I think wearing my watch ONLY for running and lifting, and leaving it off otherwise, has singlehandedly reduced my overall stress baseline by an order of magnitude.
+
+Go analog!
+
+![Not a fan.](stress.jpg)
+
+Above all else, I'm grateful for my family and friends: running buddies, Latke Daddies, Top Notch Weirdos (we've changed monikers a few times), school parents, social media friends, longtime friends-who-are-family, and actual family.
+
+I'm so, so, SO grateful for my immediate family unit. We're not perfect, and we're also perfect: I wouldn't change a thing. They are my reason for everything.
+
+![I love the colors.](colors.jpg)
+
+Happy holidays and Merry Christmas to everyone.
